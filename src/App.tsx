@@ -21,7 +21,7 @@ function App() {
                   <Dashboard />
               }
             />
-            <Route path="/" element={<Navigate to="/dashboard" replace />} />
+            <Route path="/" element={<Navigate to="/auth" replace />} />
           </Routes>
         </Router>
       </AuthProvider>
